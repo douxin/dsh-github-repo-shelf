@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GitHub Repos",
+    "description": "收录 GitHub 仓库主页，按需求提问，返回真正合适的仓库，并说明理由与风险。",
+    "detail": "docs/DETAIL.md"
+  }
+}

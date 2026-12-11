@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="rs-rail" x1="3.4" y1="24.2" x2="32.6" y2="24.2" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF4B4F"/>
+      <stop offset="0.34" stop-color="#FF8E36"/>
+      <stop offset="0.5" stop-color="#FCAE41"/>
+      <stop offset="0.66" stop-color="#A7B661"/>
+      <stop offset="0.81" stop-color="#2ED488"/>
+      <stop offset="1" stop-color="#06D18C"/>
+    </linearGradient>
+    <linearGradient id="rs-branch" x1="18" y1="24.2" x2="23.6" y2="13.2" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF8A3A"/>
+      <stop offset="0.55" stop-color="#C02BE0"/>
+      <stop offset="1" stop-color="#7A18F0"/>
+    </linearGradient>
+    <linearGradient id="rs-node" x1="23.6" y1="8.5" x2="23.6" y2="17.9" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4A22D8"/>
+      <stop offset="1" stop-color="#3340B6"/>
+    </linearGradient>
+  </defs>
+  <path d="M3.4 24.2h29.2" stroke="url(#rs-rail)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M18 24.2 23.6 13.2" stroke="url(#rs-branch)" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="8.2" cy="24.2" r="3.05" fill="#FD4C63" stroke="#EE3F4E" stroke-width="0.55"/>
+  <circle cx="18" cy="24.2" r="3.05" fill="#FDB03F" stroke="#EF9A1D" stroke-width="0.55"/>
+  <circle cx="27.8" cy="24.2" r="3.05" fill="#22C194" stroke="#0E9C8C" stroke-width="0.55"/>
+  <circle cx="23.6" cy="13.2" r="4.7" fill="url(#rs-node)" stroke="#332FA6" stroke-width="0.5"/>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GitHub Repos",
+    "description": "Collect GitHub repository homepages, then ask for what you need and get the repositories that actually fit, with reasons and caveats.",
+    "detail": "docs/DETAIL.md"
+  }
+}

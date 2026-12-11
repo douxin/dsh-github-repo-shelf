@@ -1,0 +1,26 @@
+# Dependencies — this package ships with none, but keep the door closed.
+node_modules/
+.pnpm-store/
+
+# Build output (the plugin is intentionally zero-build; these are safety nets).
+build/
+dist/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local environment and secrets
+.env
+.env.*
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Scratch
+*.local
+coverage/
