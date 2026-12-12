@@ -1,6 +1,6 @@
 {
   "name": "dsh-github-repo-shelf",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": false,
   "type": "module",
   "description": "A DeepSeek Harness sidebar shelf of GitHub repositories that recommends the right one for the job.",
