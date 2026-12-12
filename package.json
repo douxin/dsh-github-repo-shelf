@@ -5,7 +5,7 @@
   "type": "module",
   "description": "A DeepSeek Harness sidebar shelf of GitHub repositories that recommends the right one for the job.",
   "license": "MIT",
-  "author": "doux",
+  "author": "douxin",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/douxin/dsh-github-repo-shelf.git"
