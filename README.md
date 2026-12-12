@@ -21,13 +21,13 @@ A DeepSeek Harness sidebar plugin: keep a shelf of GitHub repositories, then ask
 **方式一：DSH 插件页面**
 
 1. 打开 **插件** → **安装**
-2. 粘贴仓库地址：`https://github.com/<你的账号>/<仓库名>`
+2. 粘贴仓库地址：`https://github.com/douxin/dsh-github-repo-shelf`
 3. 确认后重启或刷新
 
 **方式二：命令行**
 
 ```sh
-dsh plugin add https://github.com/<你的账号>/<仓库名>
+dsh plugin add https://github.com/douxin/dsh-github-repo-shelf
 ```
 
 ## 使用
