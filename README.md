@@ -4,8 +4,6 @@
 
 A DeepSeek Harness sidebar plugin: keep a shelf of GitHub repositories, then ask for the right one.
 
-![浏览视图](docs/design/browse.png)
-
 ---
 
 ## 它解决什么
