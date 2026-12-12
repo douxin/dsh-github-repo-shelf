@@ -1,7 +1,7 @@
-# Demo data: 22 curated repositories so the panel has something to read on day one.
-# Set to false once your own library is populated.
+# seedDemo is off for public installs: a new shelf starts empty, with a designed
+# empty state. Turn it on to explore the panel with demo data.
 - insert:
     - id: repo-shelf
       name: '@local/repo-shelf'
       config:
-        seedDemo: true
+        seedDemo: false
