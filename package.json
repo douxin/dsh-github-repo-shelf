@@ -6,6 +6,14 @@
   "description": "A DeepSeek Harness sidebar shelf of GitHub repositories that recommends the right one for the job.",
   "license": "MIT",
   "author": "doux",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/douxin/dsh-github-repo-shelf.git"
+  },
+  "bugs": {
+    "url": "https://github.com/douxin/dsh-github-repo-shelf/issues"
+  },
+  "homepage": "https://github.com/douxin/dsh-github-repo-shelf#readme",
   "keywords": [
     "dsh-plugin",
     "deepseek-harness",
