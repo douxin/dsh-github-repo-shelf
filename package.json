@@ -1,5 +1,5 @@
 {
-  "name": "@local/repo-shelf",
+  "name": "dsh-github-repo-shelf",
   "version": "0.1.0",
   "private": false,
   "type": "module",

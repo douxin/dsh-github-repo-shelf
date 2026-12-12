@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/repo-shelf',
+  id: 'dsh-github-repo-shelf',
   factory(require) {
     'use strict'
 

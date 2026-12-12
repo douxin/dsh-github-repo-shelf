@@ -96,7 +96,7 @@ dsh plugin add https://github.com/<你的账号>/<仓库名>
 ```yaml
 - insert:
     - id: repo-shelf
-      name: '@local/repo-shelf'
+      name: 'dsh-github-repo-shelf'
       config:
         seedDemo: false   # 首次启动是否塞入示例数据
         ranking: model    # 设为 lexical 则跳过模型判断

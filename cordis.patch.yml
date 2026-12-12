@@ -2,6 +2,6 @@
 # empty state. Turn it on to explore the panel with demo data.
 - insert:
     - id: repo-shelf
-      name: '@local/repo-shelf'
+      name: 'dsh-github-repo-shelf'
       config:
         seedDemo: false
